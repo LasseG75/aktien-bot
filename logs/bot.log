@@ -220,3 +220,15 @@
 2026-12-16 07:12:34 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-16 09:30:00-05:00) -> nichts zu tun.
 2026-12-16 21:55:35 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-17 09:30:00-05:00) -> nichts zu tun.
 2026-12-16 22:23:27 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-17 09:30:00-05:00) -> nichts zu tun.
+2026-12-17 18:38:05 | INFO | Konto: Cash 49370.22 $ | Depotwert 49472.16 $ | Kaufkraft 197766.31 $
+2026-12-17 18:38:05 | INFO | AAPL | Schluss 2026-12-16: 326.57 | MA20 346.66 (vorher 347.92) | MA50 345.57 (vorher 345.70) | Signal: HOLD
+2026-12-17 18:38:06 | INFO | V | Schluss 2026-12-16: 418.96 | MA20 424.15 (vorher 424.04) | MA50 414.70 (vorher 413.72) | Signal: HOLD
+2026-12-17 18:38:07 | INFO | JPM | Schluss 2026-12-16: 292.01 | MA20 313.01 (vorher 314.91) | MA50 327.59 (vorher 328.38) | Signal: HOLD
+2026-12-17 18:38:07 | INFO | BRK.B | Schluss 2026-12-16: 558.17 | MA20 571.49 (vorher 572.92) | MA50 558.92 (vorher 557.87) | Signal: HOLD
+2026-12-17 18:38:08 | INFO | ABBV | Schluss 2026-12-16: 284.50 | MA20 288.77 (vorher 289.18) | MA50 287.47 (vorher 287.09) | Signal: HOLD
+2026-12-17 18:38:08 | INFO | AMGN | Schluss 2026-12-16: 466.91 | MA20 467.61 (vorher 467.02) | MA50 453.42 (vorher 452.09) | Signal: HOLD
+2026-12-17 18:38:09 | INFO | KO | Schluss 2026-12-16: 93.14 | MA20 95.46 (vorher 95.71) | MA50 94.13 (vorher 93.98) | Signal: HOLD
+2026-12-17 18:38:09 | INFO | XOM | Schluss 2026-12-16: 146.90 | MA20 158.49 (vorher 159.50) | MA50 167.16 (vorher 167.49) | Signal: HOLD
+2026-12-17 18:38:10 | INFO | LMT | Schluss 2026-12-16: 578.30 | MA20 599.09 (vorher 599.52) | MA50 584.55 (vorher 583.13) | Signal: HOLD
+2026-12-17 18:38:10 | INFO | WM | Schluss 2026-12-16: 234.32 | MA20 241.56 (vorher 241.93) | MA50 234.64 (vorher 234.09) | Signal: HOLD
+2026-12-17 18:38:10 | INFO | Fertig: AAPL=HOLD, V=HOLD, JPM=HOLD, BRK.B=HOLD, ABBV=HOLD, AMGN=HOLD, KO=HOLD, XOM=HOLD, LMT=HOLD, WM=HOLD
