@@ -262,3 +262,16 @@
 2026-12-22 20:00:39 | INFO | WM | Schluss 2026-12-21: 235.42 | MA20 241.07 (vorher 241.24) | MA50 236.27 (vorher 235.72) | Signal: HOLD
 2026-12-22 20:00:39 | INFO | Fertig: AAPL=HOLD, V=HOLD, JPM=HOLD, BRK.B=HOLD, ABBV=HOLD, AMGN=HOLD, KO=HOLD, XOM=HOLD, LMT=HOLD, WM=HOLD
 2026-12-22 20:35:01 | INFO | Heute (2026-12-22 ET) schon gelaufen -> übersprungen.
+2026-12-23 19:42:04 | INFO | Konto: Cash 49370.22 $ | Depotwert 49475.39 $ | Kaufkraft 197775.36 $
+2026-12-23 19:42:05 | INFO | AAPL | Schluss 2026-12-22: 341.54 | MA20 344.49 (vorher 344.87) | MA50 345.50 (vorher 345.48) | Signal: HOLD
+2026-12-23 19:42:05 | INFO | AAPL | Letzte Kreuzung SELL am 2026-12-18 (vor 2 Handelstag(en)) – prüfe, ob sie umgesetzt wurde.
+2026-12-23 19:42:05 | INFO | V | Schluss 2026-12-22: 438.72 | MA20 428.88 (vorher 427.41) | MA50 418.78 (vorher 417.78) | Signal: HOLD
+2026-12-23 19:42:06 | INFO | JPM | Schluss 2026-12-22: 307.50 | MA20 310.36 (vorher 310.82) | MA50 325.40 (vorher 325.93) | Signal: HOLD
+2026-12-23 19:42:06 | INFO | BRK.B | Schluss 2026-12-22: 584.17 | MA20 572.27 (vorher 571.68) | MA50 564.01 (vorher 562.68) | Signal: HOLD
+2026-12-23 19:42:06 | INFO | ABBV | Schluss 2026-12-22: 288.17 | MA20 288.84 (vorher 288.85) | MA50 288.49 (vorher 288.32) | Signal: HOLD
+2026-12-23 19:42:07 | INFO | AMGN | Schluss 2026-12-22: 466.96 | MA20 473.72 (vorher 472.82) | MA50 458.24 (vorher 457.21) | Signal: HOLD
+2026-12-23 19:42:07 | INFO | KO | Schluss 2026-12-22: 93.28 | MA20 94.82 (vorher 94.93) | MA50 94.58 (vorher 94.50) | Signal: HOLD
+2026-12-23 19:42:08 | INFO | XOM | Schluss 2026-12-22: 158.67 | MA20 157.62 (vorher 157.53) | MA50 166.15 (vorher 166.40) | Signal: HOLD
+2026-12-23 19:42:08 | INFO | LMT | Schluss 2026-12-22: 614.74 | MA20 605.82 (vorher 603.50) | MA50 592.39 (vorher 590.27) | Signal: HOLD
+2026-12-23 19:42:08 | INFO | WM | Schluss 2026-12-22: 237.75 | MA20 240.98 (vorher 241.07) | MA50 236.82 (vorher 236.27) | Signal: HOLD
+2026-12-23 19:42:08 | INFO | Fertig: AAPL=HOLD, V=HOLD, JPM=HOLD, BRK.B=HOLD, ABBV=HOLD, AMGN=HOLD, KO=HOLD, XOM=HOLD, LMT=HOLD, WM=HOLD
