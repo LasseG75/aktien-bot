@@ -282,3 +282,17 @@
 2026-12-25 20:13:25 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-28 09:30:00-05:00) -> nichts zu tun.
 2026-12-28 23:30:27 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-29 09:30:00-05:00) -> nichts zu tun.
 2026-12-28 23:58:24 | INFO | US-Markt geschlossen (nächste Öffnung 2026-12-29 09:30:00-05:00) -> nichts zu tun.
+2026-12-29 20:57:24 | INFO | Konto: Cash 49370.22 $ | Depotwert 49478.14 $ | Kaufkraft 197783.04 $
+2026-12-29 20:57:25 | INFO | AAPL | Schluss 2026-12-28: 343.76 | MA20 342.68 (vorher 343.42) | MA50 345.62 (vorher 345.58) | Signal: HOLD
+2026-12-29 20:57:25 | INFO | V | Schluss 2026-12-28: 447.08 | MA20 432.10 (vorher 431.23) | MA50 421.78 (vorher 420.82) | Signal: HOLD
+2026-12-29 20:57:25 | INFO | JPM | Schluss 2026-12-28: 311.42 | MA20 309.12 (vorher 309.69) | MA50 323.99 (vorher 324.47) | Signal: HOLD
+2026-12-29 20:57:26 | INFO | BRK.B | Schluss 2026-12-28: 589.19 | MA20 573.53 (vorher 573.11) | MA50 567.80 (vorher 566.53) | Signal: HOLD
+2026-12-29 20:57:26 | INFO | ABBV | Schluss 2026-12-28: 293.21 | MA20 288.33 (vorher 288.27) | MA50 289.27 (vorher 289.07) | Signal: HOLD
+2026-12-29 20:57:26 | INFO | ABBV | Letzte Kreuzung SELL am 2026-12-23 (vor 2 Handelstag(en)) – prüfe, ob sie umgesetzt wurde.
+2026-12-29 20:57:26 | INFO | AMGN | Schluss 2026-12-28: 474.83 | MA20 474.11 (vorher 474.08) | MA50 461.43 (vorher 460.57) | Signal: HOLD
+2026-12-29 20:57:27 | INFO | KO | Schluss 2026-12-28: 94.86 | MA20 94.40 (vorher 94.50) | MA50 94.78 (vorher 94.72) | Signal: HOLD
+2026-12-29 20:57:27 | INFO | KO | Letzte Kreuzung SELL am 2026-12-23 (vor 2 Handelstag(en)) – prüfe, ob sie umgesetzt wurde.
+2026-12-29 20:57:27 | INFO | XOM | Schluss 2026-12-28: 161.40 | MA20 157.83 (vorher 157.77) | MA50 165.32 (vorher 165.56) | Signal: HOLD
+2026-12-29 20:57:27 | INFO | LMT | Schluss 2026-12-28: 623.61 | MA20 610.21 (vorher 609.15) | MA50 598.77 (vorher 596.89) | Signal: HOLD
+2026-12-29 20:57:28 | INFO | WM | Schluss 2026-12-28: 242.98 | MA20 240.37 (vorher 240.50) | MA50 238.30 (vorher 237.91) | Signal: HOLD
+2026-12-29 20:57:28 | INFO | Fertig: AAPL=HOLD, V=HOLD, JPM=HOLD, BRK.B=HOLD, ABBV=HOLD, AMGN=HOLD, KO=HOLD, XOM=HOLD, LMT=HOLD, WM=HOLD
