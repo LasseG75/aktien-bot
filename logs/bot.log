@@ -311,3 +311,4 @@
 2026-12-31 20:41:12 | INFO | WM | Schluss 2026-12-30: 240.80 | MA20 240.31 (vorher 240.33) | MA50 238.96 (vorher 238.65) | Signal: HOLD
 2026-12-31 20:41:12 | INFO | Fertig: AAPL=HOLD, V=HOLD, JPM=HOLD, BRK.B=HOLD, ABBV=HOLD, AMGN=HOLD, KO=HOLD, XOM=HOLD, LMT=HOLD, WM=HOLD
 2026-12-31 21:05:25 | INFO | US-Markt geschlossen (nächste Öffnung 2027-01-04 09:30:00-05:00) -> nichts zu tun.
+2027-01-01 21:00:08 | INFO | US-Markt geschlossen (nächste Öffnung 2027-01-04 09:30:00-05:00) -> nichts zu tun.
